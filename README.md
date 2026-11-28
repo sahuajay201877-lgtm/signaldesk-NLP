@@ -1,6 +1,6 @@
 # 🛰️ The Signal Desk: Real-World Text Classification & Domain-Shift Stress Test
 **Epoch Zero 2026 — NLP Bootcamp Capstone Project (Advanced Track)**  
-**Author:** Ajay Sahu (Roll No: 25B3005)  
+**Author:** Ajay Sahu
 **Live Demo (Hugging Face Space):** [https://huggingface.co/spaces/ajay-sahu-06092006/signal-desk-demo](https://huggingface.co/spaces/ajay-sahu-06092006/signal-desk-demo)  
 **Fine-Tuned Model Hub:** [https://huggingface.co/ajay-sahu-06092006/signal-desk-distilbert](https://huggingface.co/ajay-sahu-06092006/signal-desk-distilbert)
 
